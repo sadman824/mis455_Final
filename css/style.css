@@ -1,0 +1,4 @@
+/* Keep the line breaks that the API sends in the instructions */
+.meal-instructions {
+  white-space: pre-line;
+}
